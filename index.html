@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>AI Chatbot</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="chat-container">
+
+<div class="chat-header">
+AI Chatbot
+<button onclick="clearChat()" class="reset-btn">New Chat</button>
+</div>
+
+<div id="chatbox" class="chatbox"></div>
+
+<div class="input-container">
+
+<input 
+id="userInput" 
+type="text" 
+placeholder="Type your message..."
+autocomplete="off"
+/>
+
+<button onclick="sendMessage()">Send</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+
+/* send message when pressing Enter */
+
+document.getElementById("userInput")
+.addEventListener("keypress",function(e){
+
+if(e.key === "Enter"){
+sendMessage();
+}
+
+});
+
+/* clear chat window */
+
+function clearChat(){
+document.getElementById("chatbox").innerHTML="";
+}
+
+</script>
+
+</body>
+
+</html>
